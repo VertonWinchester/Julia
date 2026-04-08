@@ -1,0 +1,6 @@
+print("Digite seu nome: ")
+name = readline()
+print("digite sua data de nascimento: ")
+age = readline()
+idade = 2021 - parse(Int64, age)
+println("meu nome é $name, e tenho $idade anos")
